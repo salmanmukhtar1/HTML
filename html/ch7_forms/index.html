@@ -1,0 +1,236 @@
+<form action="#" method="post" enctype="multipart/form-data">
+
+  <fieldset>
+    <legend>Patient Registration Form</legend>
+
+    <h2>Patient Information</h2>
+
+    <label>Patient ID</label>
+    <input type="text" name="patient_id" required><br><br>
+
+    <label>First Name</label>
+    <input type="text" name="first_name" required><br><br>
+
+    <label>Middle Name</label>
+    <input type="text" name="middle_name"><br><br>
+
+    <label>Last Name</label>
+    <input type="text" name="last_name" required><br><br>
+
+    <label>Date of Birth</label>
+    <input type="date" name="dob" required><br><br>
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+    <br><br>
+
+    <label>Nationality</label>
+    <input type="text" name="nationality"><br><br>
+
+    <label>National ID / Passport</label>
+    <input type="text" name="national_id"><br><br>
+
+    <label>Patient Photo</label>
+    <input type="file" name="patient_photo"><br><br>
+
+    <h2>Contact Information</h2>
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone"><br><br>
+
+    <label>Email</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Address</label><br>
+    <textarea name="address" rows="4" cols="50"></textarea><br><br>
+
+    <label>City</label>
+    <input type="text" name="city"><br><br>
+
+    <label>State/Province</label>
+    <input type="text" name="state"><br><br>
+
+    <label>Country</label>
+    <input type="text" name="country"><br><br>
+
+    <label>Postal Code</label>
+    <input type="text" name="postal_code"><br><br>
+
+    <h2>Emergency Contact</h2>
+
+    <label>Emergency Contact Name</label>
+    <input type="text" name="emergency_name"><br><br>
+
+    <label>Relationship</label>
+    <input type="text" name="relationship"><br><br>
+
+    <label>Emergency Phone</label>
+    <input type="tel" name="emergency_phone"><br><br>
+
+    <h2>Medical Information</h2>
+
+    <label>Blood Group</label>
+    <select name="blood_group">
+      <option>A+</option>
+      <option>A-</option>
+      <option>B+</option>
+      <option>B-</option>
+      <option>AB+</option>
+      <option>AB-</option>
+      <option>O+</option>
+      <option>O-</option>
+    </select><br><br>
+
+    <label>Allergies</label><br>
+    <textarea name="allergies" rows="3"></textarea><br><br>
+
+    <label>Current Medications</label><br>
+    <textarea name="medications" rows="3"></textarea><br><br>
+
+    <label>Medical History</label><br>
+    <textarea name="medical_history" rows="4"></textarea><br><br>
+
+    <label>Past Surgeries</label><br>
+    <textarea name="surgeries" rows="4"></textarea><br><br>
+
+    <label>Chief Complaint</label><br>
+    <textarea name="chief_complaint" rows="4"></textarea><br><br>
+
+    <h2>Insurance Information</h2>
+
+    <label>Insurance Provider</label>
+    <input type="text" name="insurance_provider"><br><br>
+
+    <label>Policy Number</label>
+    <input type="text" name="policy_number"><br><br>
+
+    <label>Insurance Expiry Date</label>
+    <input type="date" name="insurance_expiry"><br><br>
+
+    <label>Insurance Card Upload</label>
+    <input type="file" name="insurance_card"><br><br>
+
+    <h2>Admission Details</h2>
+
+    <label>Admission Date</label>
+    <input type="date" name="admission_date"><br><br>
+
+    <label>Admission Time</label>
+    <input type="time" name="admission_time"><br><br>
+
+    <label>Admission Type</label>
+    <select name="admission_type">
+      <option>Emergency</option>
+      <option>Walk-In</option>
+      <option>Referral</option>
+      <option>Scheduled</option>
+    </select><br><br>
+
+    <label>Department</label>
+    <select name="department">
+      <option>Emergency</option>
+      <option>Cardiology</option>
+      <option>Neurology</option>
+      <option>Orthopedics</option>
+      <option>Pediatrics</option>
+      <option>Maternity</option>
+      <option>ICU</option>
+      <option>Surgery</option>
+    </select><br><br>
+
+    <h2>Bed Assignment</h2>
+
+    <label>Building</label>
+    <select name="building">
+      <option>Building A</option>
+      <option>Building B</option>
+      <option>Building C</option>
+    </select><br><br>
+
+    <label>Floor</label>
+    <select name="floor">
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <option>4</option>
+      <option>5</option>
+    </select><br><br>
+
+    <label>Room Number</label>
+    <input type="text" name="room_number"><br><br>
+
+    <label>Bed Number</label>
+    <input type="text" name="bed_number"><br><br>
+
+    <h2>Doctor Assignment</h2>
+
+    <label>Attending Doctor</label>
+    <input type="text" name="doctor"><br><br>
+
+    <label>Referring Doctor</label>
+    <input type="text" name="referring_doctor"><br><br>
+
+    <h2>Vital Signs</h2>
+
+    <label>Height (cm)</label>
+    <input type="number" name="height"><br><br>
+
+    <label>Weight (kg)</label>
+    <input type="number" name="weight"><br><br>
+
+    <label>Temperature (°C)</label>
+    <input type="number" step="0.1" name="temperature"><br><br>
+
+    <label>Heart Rate (BPM)</label>
+    <input type="number" name="heart_rate"><br><br>
+
+    <label>Blood Pressure Systolic</label>
+    <input type="number" name="bp_systolic"><br><br>
+
+    <label>Blood Pressure Diastolic</label>
+    <input type="number" name="bp_diastolic"><br><br>
+
+    <label>Oxygen Saturation (%)</label>
+    <input type="number" name="oxygen"><br><br>
+
+    <h2>Status</h2>
+
+    <label>Patient Status</label>
+    <select name="patient_status">
+      <option>Pending</option>
+      <option>Admitted</option>
+      <option>Under Observation</option>
+      <option>Transferred</option>
+      <option>Discharged</option>
+    </select><br><br>
+
+    <label>Priority Level</label>
+    <select name="priority_level">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+      <option>Critical</option>
+    </select><br><br>
+
+    <h2>Consent</h2>
+
+    <input type="checkbox" name="treatment_consent" required>
+    I consent to treatment.<br><br>
+
+    <input type="checkbox" name="privacy_consent" required>
+    I accept the privacy policy.<br><br>
+
+    <input type="checkbox" name="data_consent">
+    I consent to data processing.<br><br>
+
+    <label>Additional Notes</label><br>
+    <textarea name="notes" rows="5" cols="60"></textarea><br><br>
+
+    <button type="submit">Register Patient</button>
+    <button type="reset">Clear Form</button>
+
+  </fieldset>
+
+</form>
