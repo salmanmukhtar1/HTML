@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semantic Layout</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:20px;
+}
+
+header{
+    background:#ff6b6b;
+    color:white;
+    text-align:center;
+    padding:30px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+nav{
+    background:#4ecdc4;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    justify-content:center;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+main{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+section{
+    background:#ffe66d;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+article{
+    background:#6a89cc;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+aside{
+    background:#9b59b6;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    background:#2d3436;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+button{
+    background:#ff9f43;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#e67e22;
+}
+
+@media(max-width:768px){
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🌈 Semantic HTML Layout</h1>
+    <p>Beautiful colorful page using semantic elements</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+<main>
+
+<section>
+    <h2>Welcome Section</h2>
+    <p>
+        This section demonstrates the use of semantic HTML with modern CSS.
+    </p>
+
+    <article>
+        <h3>Article 1</h3>
+        <p>
+            Articles contain self-contained information that can stand on its own.
+        </p>
+    </article>
+
+    <article>
+        <h3>Article 2</h3>
+        <p>
+            Semantic elements improve accessibility and SEO.
+        </p>
+    </article>
+
+    <button>Read More</button>
+
+</section>
+
+<section>
+    <h2>Another Section</h2>
+    <p>
+        You can place additional content, cards, images, or blog posts here.
+    </p>
+</section>
+
+</main>
+
+<aside>
+    <h2>Sidebar</h2>
+    <p>📢 Latest News</p>
+    <hr>
+    <p>🎨 CSS Tips</p>
+    <hr>
+    <p>🚀 HTML5 Features</p>
+    <hr>
+    <p>💻 Responsive Design</p>
+</aside>
+
+</div>
+
+<footer>
+    <h3>Footer</h3>
+    <p>© 2026 Semantic Layout Example</p>
+</footer>
+
+</body>
+</html>
